@@ -4,7 +4,7 @@ This project aims to provide a tool that interconnects common cryptographic inte
 
 The MPC Bridge consists of multiple components:
 
-- [Bridge Controller](./Bridge-Controller.md) ([GitHub](https://github.com/KristianMika/bridge-controller))
-- [Cryptoki Bridge](./Cryptoki-Bridge.md) ([GitHub](https://github.com/KristianMika/cryptoki-bridge))
-- [FIDO2 Bridge](./Fido2-Bridge.md) (tbd)
-- [Web eID Bridge](./Web-eID-Bridge.md) (tbd)
+- [Bridge Controller](.%2FBridge-Controller) ([GitHub](https://github.com/KristianMika/bridge-controller))
+- [Cryptoki Bridge](.%2FCryptoki-Bridge) ([GitHub](https://github.com/KristianMika/cryptoki-bridge))
+- [FIDO2 Bridge](.%2FFido2-Bridge) (tbd)
+- [Web eID Bridge](.%2FWeb-eID-Bridge) (tbd)
